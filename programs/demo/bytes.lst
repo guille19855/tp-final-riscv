@@ -1,0 +1,7 @@
+direc.    palabra   linea  fuente                            instruccion real
+00000000  fff00293      7  li    t0, -1                      addi x5, x0, -1
+00000004  00500223      8  sb    t0, 4(zero)                 sb x5, 4(x0)
+00000008  00400303      9  lb    t1, 4(zero)                 lb x6, 4(x0)
+0000000c  00404383     10  lbu   t2, 4(zero)                 lbu x7, 4(x0)
+00000010  00402e03     11  lw    t3, 4(zero)                 lw x28, 4(x0)
+00000014  00100073     12  halt                              halt

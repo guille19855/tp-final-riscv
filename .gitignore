@@ -27,6 +27,7 @@ desktop.ini
 # Salida de scripts/sim.sh y backups locales
 sim_out/
 *.bak_fase0
+docs/informe/backup/
 *.zip
 
 # PDFs (enunciado, TEORICO/, TPs anteriores): no se suben al repo,

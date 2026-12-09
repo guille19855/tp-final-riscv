@@ -1,0 +1,6 @@
+direc.    palabra   linea  fuente                            instruccion real
+00000000  00300293      6  li    t0, 3                       addi x5, x0, 3
+00000004  00528333      7  add   t1, t0, t0                  add x6, x5, x5
+00000008  005303b3      8  add   t2, t1, t0                  add x7, x6, x5
+0000000c  00538e33      9  add   t3, t2, t0                  add x28, x7, x5
+00000010  00100073     10  halt                              halt

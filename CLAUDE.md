@@ -2,11 +2,11 @@
 
 Este archivo es el contexto del proyecto para Claude Code: se carga solo al abrir
 esta carpeta. Lo armó Guillermo el 12/11/2026, al pasarle el proyecto a Nicolás
-hasta la etapa ID, y se actualizó el 23/11/2026 con el estado final.
+hasta la etapa ID, y se actualizó el 08/12/2026 con el estado final.
 
-**Estado:** el procesador, la Debug Unit y la interfaz están terminados. Están
-verificados en simulación y en la placa a 85 MHz. Falta cerrar el informe (capturas y
-portada) y preparar la defensa.
+**Estado: TERMINADO y APROBADO.** El procesador, la Debug Unit y la interfaz están
+verificados en simulación y en la placa a 85 MHz. El informe está completo (22
+capturas, portada, conclusiones). La defensa se aprobó.
 
 ## Cómo trabajar (reglas del equipo)
 
@@ -133,7 +133,7 @@ portada) y preparar la defensa.
    - la memoria usada se lleva con un mapa de bits en hardware (`dmem_used.v`);
    - los latches se leen con un mux de 16 palabras en `cpu_top`.
 
-## Estado (23/11/2026)
+## Estado (08/12/2026)
 
 | Fase | Qué | Estado |
 |---|---|---|
@@ -145,7 +145,7 @@ portada) y preparar la defensa.
 | 9 | Interfaz Python (CLI + GUI tkinter) | ✅ |
 | 10 | Timing | ✅ fmax post-síntesis 64,9 → 90,5 MHz; placa a 85 MHz (WNS +0,59) |
 | 11 | Saltos en ID | evaluada y descartada |
-| **12** | **Informe y defensa** | **← falta: 22 capturas en los recuadros amarillos, portada, ensayo** |
+| 12 | Informe y defensa | ✅ informe completo (con conclusiones), defensa aprobada |
 
 **Páginas de referencia** (publicadas; pedir acceso a Guillermo si no abren):
 
